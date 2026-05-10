@@ -1,0 +1,22 @@
+.text-gradient {
+  background: linear-gradient(120deg, var(--clr-primary-500), var(--clr-accent-400));
+  background-clip: text;
+  color: transparent;
+}
+
+.surface-card {
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  background-color: color-mix(in srgb, var(--clr-surface) 88%, transparent);
+  box-shadow: var(--shadow-sm);
+}
+
+.touch-target {
+  min-inline-size: 44px;
+  min-block-size: 44px;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--clr-primary-500);
+  outline-offset: 2px;
+}

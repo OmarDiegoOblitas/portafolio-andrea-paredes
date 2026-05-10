@@ -1,0 +1,8 @@
+const TheMobileMenu_vue_vue_type_style_index_0_scoped_7556f054_lang = ".mobile-menu[data-v-7556f054]{background:#1118227a;inset:0;opacity:0;pointer-events:none;position:fixed;transition:opacity var(--duration-base) var(--ease-in-out);z-index:var(--z-overlay)}.mobile-menu--open[data-v-7556f054]{opacity:1;pointer-events:auto}.mobile-menu__panel[data-v-7556f054]{background:var(--clr-surface);border-left:1px solid var(--clr-border);display:flex;flex-direction:column;gap:var(--space-lg);height:100%;margin-left:auto;padding:var(--space-lg) var(--space-md);transform:translate(100%);transition:transform var(--duration-base) var(--ease-out-expo);width:min(86vw,320px)}.mobile-menu--open .mobile-menu__panel[data-v-7556f054]{transform:translate(0)}.mobile-menu__close[data-v-7556f054]{align-self:flex-end;background:var(--clr-surface-alt);border:1px solid var(--clr-border);border-radius:var(--radius-full);min-height:44px;min-width:44px}.mobile-menu__nav[data-v-7556f054]{display:grid;gap:var(--space-xs)}.mobile-menu__link[data-v-7556f054]{align-items:center;border:1px solid transparent;border-radius:var(--radius-md);color:var(--clr-text);display:flex;min-height:44px;padding-inline:var(--space-sm)}.mobile-menu__link[data-v-7556f054]:active,.mobile-menu__link[data-v-7556f054]:focus-visible{background:#14b8a51a;border-color:var(--clr-primary-300)}@media(min-width:768px){.mobile-menu[data-v-7556f054]{display:none}}";
+
+const TheMobileMenuStyles_TzqkUQM = [
+  TheMobileMenu_vue_vue_type_style_index_0_scoped_7556f054_lang
+];
+
+export { TheMobileMenuStyles_TzqkUQM as default };
+//# sourceMappingURL=TheMobileMenu-styles.-tzqkUQM.mjs.map

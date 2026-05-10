@@ -1,0 +1,13 @@
+{
+  "site": {
+    "title": "Chemical Engineering Portfolio"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "publications": "Publications",
+    "contact": "Contact"
+  }
+}

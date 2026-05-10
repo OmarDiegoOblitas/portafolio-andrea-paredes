@@ -1,0 +1,40 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--fs-3xl);
+}
+
+h2 {
+  font-size: var(--fs-2xl);
+}
+
+h3 {
+  font-size: var(--fs-xl);
+}
+
+p,
+li {
+  max-width: 70ch;
+  color: var(--clr-text-muted);
+  text-wrap: pretty;
+}
+
+small,
+.caption {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-subtle);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}

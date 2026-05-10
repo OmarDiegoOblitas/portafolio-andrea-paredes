@@ -1,0 +1,29 @@
+CHECKLIST DE AUDITORIA DE GRANOS
+Autora: Andrea Rosario
+Version: 1.0
+
+1) Recepcion y Muestreo
+- Verificar representatividad de muestra por lote.
+- Confirmar limpieza de calador y contenedores.
+- Registrar hora, chofer, patente y procedencia.
+
+2) Ensayos de Calidad
+- Humedad (%): dentro del rango aceptado.
+- Peso hectolitrico (kg/hl): registrar y comparar contra especificacion.
+- Materias extranas (%): evaluar segun norma vigente.
+- Grano danado / quebrado (%): clasificar y documentar.
+
+3) Condiciones de Almacenamiento
+- Revisar temperatura y ventilacion de silo.
+- Confirmar estado de aireacion y alarmas.
+- Validar integridad de sellos y ausencia de plagas.
+
+4) Trazabilidad y Registros
+- Completar planilla de recepcion.
+- Adjuntar evidencias fotograficas y observaciones.
+- Firmar conformidad del analista responsable.
+
+5) Criterios de Accion
+- Aceptar lote.
+- Aceptar con observaciones.
+- Rechazar lote por incumplimiento critico.

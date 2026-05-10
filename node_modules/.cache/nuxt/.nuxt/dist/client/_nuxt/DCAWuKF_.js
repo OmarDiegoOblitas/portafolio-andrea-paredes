@@ -1,0 +1,1 @@
+import{_ as c,o as a,c as s,C as n}from"./BIaZdM1H.js";const t={},_={class:"app-card surface-card"};function o(e,r){return a(),s("article",_,[n(e.$slots,"default",{},void 0)])}const p=Object.assign(c(t,[["render",o],["__scopeId","data-v-f9896910"]]),{__name:"AppCard"});export{p as _};

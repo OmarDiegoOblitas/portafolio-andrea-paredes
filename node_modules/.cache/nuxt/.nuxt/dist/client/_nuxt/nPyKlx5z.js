@@ -1,0 +1,1 @@
+import{e as s,o as n,c as o,C as t,x as p,_}from"./BIaZdM1H.js";const c=s({__name:"AppBadge",props:{tone:{default:"neutral"}},setup(e){return(a,r)=>(n(),o("span",{class:p(["app-badge",`app-badge--${e.tone}`])},[t(a.$slots,"default",{},void 0)],2))}}),l=Object.assign(_(c,[["__scopeId","data-v-92fd60f6"]]),{__name:"AppBadge"});export{l as _};

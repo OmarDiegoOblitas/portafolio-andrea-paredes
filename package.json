@@ -1,0 +1,39 @@
+{
+  "name": "portfolio-bioquimico",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "node --require ./scripts/object-groupby-polyfill.cjs ./node_modules/eslint/bin/eslint.js .",
+    "format": "prettier --write .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@nuxtjs/i18n": "^10.3.0",
+    "@nuxtjs/seo": "^5.1.3",
+    "@vueuse/core": "^13.1.0",
+    "@vueuse/motion": "^3.0.3",
+    "lucide-vue-next": "^0.511.0",
+    "nuxt": "^4.4.4",
+    "simple-icons": "^16.19.0",
+    "vue": "^3.5.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.4.1",
+    "@vue/test-utils": "^2.4.6",
+    "eslint": "^9.30.1",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "vue-tsc": "^3.2.6"
+  }
+}

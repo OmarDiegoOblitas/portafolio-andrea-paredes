@@ -1,0 +1,9 @@
+[data-theme='dark'] {
+  --clr-surface: #0a0f1a;
+  --clr-surface-alt: #0f172a;
+  --clr-border: #1e293b;
+  --clr-text: #f1f5f9;
+  --clr-text-muted: #94a3b8;
+  --clr-text-subtle: #475569;
+  --shadow-glow: 0 0 32px hsl(175 84% 40% / 0.4);
+}

@@ -1,0 +1,13 @@
+{
+  "site": {
+    "title": "Portfolio Profesional - Ingenieria Quimica"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mi",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "publications": "Publicaciones",
+    "contact": "Contacto"
+  }
+}

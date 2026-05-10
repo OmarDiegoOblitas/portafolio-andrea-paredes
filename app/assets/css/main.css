@@ -1,0 +1,10 @@
+@layer tokens, base, layout, components, utilities;
+
+@import './tokens.css' layer(tokens);
+@import './themes/light.css' layer(tokens);
+@import './themes/dark.css' layer(tokens);
+@import './reset.css' layer(base);
+@import './typography.css' layer(base);
+@import './layout.css' layer(layout);
+@import './animations.css' layer(components);
+@import './utilities.css' layer(utilities);

@@ -1,0 +1,28 @@
+GUIA RAPIDA DE CRITERIOS DE RECHAZO EN RECEPCION DE TRIGO/MAIZ
+Autora: Andrea Rosario
+Version: 1.0
+
+OBJETIVO
+Unificar criterios de decision para recepcion segura y rentable.
+
+CRITERIOS CRITICOS DE RECHAZO
+- Humedad fuera de limite contractual.
+- Evidencia de micelio/hongos activos.
+- Olores anormales (fermentacion, moho, quimicos).
+- Presencia de cuerpos extranos peligrosos.
+- Plagas vivas en muestra representativa.
+
+CRITERIOS DE ALERTA (REQUIEREN VALIDACION ADICIONAL)
+- Incremento inusual de grano quebrado.
+- Variacion abrupta de peso hectolitrico.
+- Coloracion no habitual o dano por calor.
+
+PROTOCOLO RAPIDO
+1. Confirmar muestra representativa.
+2. Repetir medicion con equipo calibrado.
+3. Escalar a supervisora si hay desvio critico.
+4. Emitir decision: aceptar, observar o rechazar.
+5. Registrar decision y evidencia en sistema.
+
+NOTA
+Los limites numericos deben alinearse con contrato comercial, norma interna y legislacion vigente.

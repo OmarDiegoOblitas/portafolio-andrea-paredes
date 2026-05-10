@@ -1,0 +1,8 @@
+[data-theme='light'] {
+  --clr-surface: #f8fafc;
+  --clr-surface-alt: #f1f5f9;
+  --clr-border: #e2e8f0;
+  --clr-text: #0f172a;
+  --clr-text-muted: #64748b;
+  --clr-text-subtle: #94a3b8;
+}
